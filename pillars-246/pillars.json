@@ -1,0 +1,5419 @@
+{
+  "count": 246,
+  "slot": "universal-808",
+  "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+  "pillars": [
+    {
+      "pillar": 1,
+      "name": "10x Proof of Concept",
+      "slug": "10x-proof-of-concept",
+      "desc": "proof-of-concept demo",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/10x-proof-of-concept.md"
+    },
+    {
+      "pillar": 2,
+      "name": "172 Generators",
+      "slug": "172-generators",
+      "desc": "generator shelf",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/172-generators.md"
+    },
+    {
+      "pillar": 3,
+      "name": "3 Minis One APK",
+      "slug": "3-minis-one-apk",
+      "desc": "three mini apps in one APK pack",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/3-minis-one-apk.md"
+    },
+    {
+      "pillar": 4,
+      "name": "50 Free Websites",
+      "slug": "50-free-websites",
+      "desc": "free website offers shelf",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/50-free-websites.md"
+    },
+    {
+      "pillar": 5,
+      "name": "808 Fun Pack",
+      "slug": "808-fun-pack",
+      "desc": "fun tools pack",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/808-fun-pack.md"
+    },
+    {
+      "pillar": 6,
+      "name": "808 Revenue Leak Scanner",
+      "slug": "808-revenue-leak-scanner",
+      "desc": "revenue leak scanner",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/808-revenue-leak-scanner.md"
+    },
+    {
+      "pillar": 7,
+      "name": "808 Template Marketplace",
+      "slug": "808-template-marketplace",
+      "desc": "template marketplace",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/808-template-marketplace.md"
+    },
+    {
+      "pillar": 8,
+      "name": "About the Business \u2014 XKSH808 Digital Services Hawaii",
+      "slug": "about-the-business-xksh808-digital-services-hawaii",
+      "desc": "about the business page",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/about-the-business-xksh808-digital-services-hawaii.md"
+    },
+    {
+      "pillar": 9,
+      "name": "Agency Command Center",
+      "slug": "agency-command-center",
+      "desc": "agency command dashboard",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/agency-command-center.md"
+    },
+    {
+      "pillar": 10,
+      "name": "Agency Coworker Dashboard",
+      "slug": "agency-coworker-dashboard",
+      "desc": "agency coworker dashboard",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/agency-coworker-dashboard.md"
+    },
+    {
+      "pillar": 11,
+      "name": "Agent Concierge",
+      "slug": "agent-concierge",
+      "desc": "agent concierge desk",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/agent-concierge.md"
+    },
+    {
+      "pillar": 12,
+      "name": "Agent Messenger",
+      "slug": "agent-messenger",
+      "desc": "agent messenger hub",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/agent-messenger.md"
+    },
+    {
+      "pillar": 13,
+      "name": "AI Agent Creators",
+      "slug": "ai-agent-creators",
+      "desc": "AI agent creators shelf",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/ai-agent-creators.md"
+    },
+    {
+      "pillar": 14,
+      "name": "AI Builder",
+      "slug": "ai-builder",
+      "desc": "AI builder tool",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/ai-builder.md"
+    },
+    {
+      "pillar": 15,
+      "name": "AI Lab",
+      "slug": "ai-lab",
+      "desc": "AI lab workspace",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/ai-lab.md"
+    },
+    {
+      "pillar": 16,
+      "name": "AI Lab \u2014 MUSE-X-PERT OS",
+      "slug": "ai-lab-muse-x-pert-os",
+      "desc": "AI lab in MuseXpert OS",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/ai-lab-muse-x-pert-os.md"
+    },
+    {
+      "pillar": 17,
+      "name": "AI Skill Generator",
+      "slug": "ai-skill-generator",
+      "desc": "AI skill generator",
+      "category": "SKILLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/ai-skill-generator.md"
+    },
+    {
+      "pillar": 18,
+      "name": "AI Tools",
+      "slug": "ai-tools",
+      "desc": "AI tools shelf",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/ai-tools.md"
+    },
+    {
+      "pillar": 19,
+      "name": "The Full Picture",
+      "slug": "all-under-one-roof",
+      "desc": "full picture overview",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/all-under-one-roof.md"
+    },
+    {
+      "pillar": 20,
+      "name": "anykinedesign808 \u2014 Content Lab Studio",
+      "slug": "anykinedesign808-content-lab-studio",
+      "desc": "content lab studio",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/anykinedesign808-content-lab-studio.md"
+    },
+    {
+      "pillar": 21,
+      "name": "App Maker 808",
+      "slug": "app-maker-808",
+      "desc": "app maker",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/app-maker-808.md"
+    },
+    {
+      "pillar": 22,
+      "name": "Appointment Setter",
+      "slug": "appointment-setter",
+      "desc": "appointment setter",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/appointment-setter.md"
+    },
+    {
+      "pillar": 23,
+      "name": "Asset Forge",
+      "slug": "asset-forge",
+      "desc": "asset forge builder",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/asset-forge.md"
+    },
+    {
+      "pillar": 24,
+      "name": "Asset Showcase",
+      "slug": "asset-showcase",
+      "desc": "asset showcase",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/asset-showcase.md"
+    },
+    {
+      "pillar": 25,
+      "name": "Authorised OSINT Toolkit",
+      "slug": "authorised-osint-toolkit",
+      "desc": "authorised OSINT toolkit",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/authorised-osint-toolkit.md"
+    },
+    {
+      "pillar": 26,
+      "name": "Automation 808",
+      "slug": "automation-808",
+      "desc": "automation workflows",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/automation-808.md"
+    },
+    {
+      "pillar": 27,
+      "name": "AWS Builder",
+      "slug": "aws-builder",
+      "desc": "AWS builder",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/aws-builder.md"
+    },
+    {
+      "pillar": 28,
+      "name": "Barber Template Pack",
+      "slug": "barber-template-pack",
+      "desc": "barber site templates",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/barber-template-pack.md"
+    },
+    {
+      "pillar": 29,
+      "name": "BinProof",
+      "slug": "binproof",
+      "desc": "bin proof tool",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/binproof.md"
+    },
+    {
+      "pillar": 30,
+      "name": "Bixberry",
+      "slug": "bixberry",
+      "desc": "Bixberry space",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/bixberry.md"
+    },
+    {
+      "pillar": 31,
+      "name": "BYO Canva",
+      "slug": "byo-canva",
+      "desc": "Build Your Own design tool; Mercury Antigravity Turbo Engine, SOP pack, Avatar Influencer, Automation808, Compliance, Way Out, BaaS",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/byo-canva.md"
+    },
+    {
+      "pillar": 32,
+      "name": "BYO Everything",
+      "slug": "byo-everything",
+      "desc": "sovereign PC from Android cockpit; Termux/Cue/Arena lanes, RSIS gate, manifest",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/byo-everything.md"
+    },
+    {
+      "pillar": 33,
+      "name": "Call Handoff",
+      "slug": "call-handoff",
+      "desc": "call handoff tool",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/call-handoff.md"
+    },
+    {
+      "pillar": 34,
+      "name": "Cartoon Pipeline",
+      "slug": "cartoon-pipeline",
+      "desc": "cartoon pipeline",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/cartoon-pipeline.md"
+    },
+    {
+      "pillar": 35,
+      "name": "ClickUp",
+      "slug": "clickup",
+      "desc": "ClickUp workspace",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/clickup.md"
+    },
+    {
+      "pillar": 36,
+      "name": "Client Success",
+      "slug": "client-success",
+      "desc": "client success desk",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/client-success.md"
+    },
+    {
+      "pillar": 37,
+      "name": "Client Success \u2014 MUSE-X-PERT OS",
+      "slug": "client-success-muse-x-pert-os",
+      "desc": "client success in MuseXpert OS",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/client-success-muse-x-pert-os.md"
+    },
+    {
+      "pillar": 38,
+      "name": "ClipForge",
+      "slug": "clipforge",
+      "desc": "clip forge video tool",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/clipforge.md"
+    },
+    {
+      "pillar": 39,
+      "name": "Close Package",
+      "slug": "close-package",
+      "desc": "close package",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/close-package.md"
+    },
+    {
+      "pillar": 40,
+      "name": "CoGpt 6-Question Quiz",
+      "slug": "cogpt-6-question-quiz",
+      "desc": "six-question quiz",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/cogpt-6-question-quiz.md"
+    },
+    {
+      "pillar": 41,
+      "name": "CoGpt Client Portal",
+      "slug": "cogpt-client-portal",
+      "desc": "client portal",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/cogpt-client-portal.md"
+    },
+    {
+      "pillar": 42,
+      "name": "Command Draft Board",
+      "slug": "command-draft-board",
+      "desc": "command draft board",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/command-draft-board.md"
+    },
+    {
+      "pillar": 43,
+      "name": "Command Facility",
+      "slug": "command-facility",
+      "desc": "command facility",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/command-facility.md"
+    },
+    {
+      "pillar": 44,
+      "name": "Community MuseXpert",
+      "slug": "community-musexpert",
+      "desc": "community MuseXpert",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/community-musexpert.md"
+    },
+    {
+      "pillar": 45,
+      "name": "Community Space",
+      "slug": "community-space",
+      "desc": "community space",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/community-space.md"
+    },
+    {
+      "pillar": 46,
+      "name": "Company Monitor",
+      "slug": "company-monitor",
+      "desc": "company monitor",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/company-monitor.md"
+    },
+    {
+      "pillar": 47,
+      "name": "Completed Software Avatar",
+      "slug": "completed-software-avatar",
+      "desc": "software avatar / constructor",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/completed-software-avatar.md"
+    },
+    {
+      "pillar": 48,
+      "name": "Connect",
+      "slug": "connect",
+      "desc": "connect page",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/connect.md"
+    },
+    {
+      "pillar": 49,
+      "name": "Content Studio",
+      "slug": "content-studio",
+      "desc": "content studio",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/content-studio.md"
+    },
+    {
+      "pillar": 50,
+      "name": "Content Studio \u2014 MUSE-X-PERT OS",
+      "slug": "content-studio-muse-x-pert-os",
+      "desc": "content studio in MuseXpert OS",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/content-studio-muse-x-pert-os.md"
+    },
+    {
+      "pillar": 51,
+      "name": "Contractor Quote Calculator",
+      "slug": "contractor-quote-calculator",
+      "desc": "contractor quote calculator",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/contractor-quote-calculator.md"
+    },
+    {
+      "pillar": 52,
+      "name": "Conveyor Line Process",
+      "slug": "conveyor-line-process",
+      "desc": "conveyor line process",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/conveyor-line-process.md"
+    },
+    {
+      "pillar": 53,
+      "name": "CoreRun",
+      "slug": "corerun",
+      "desc": "CoreRun system",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/corerun.md"
+    },
+    {
+      "pillar": 54,
+      "name": "CornerSite",
+      "slug": "cornersite",
+      "desc": "CornerSite door builder",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/cornersite.md"
+    },
+    {
+      "pillar": 55,
+      "name": "cornersite808",
+      "slug": "cornersite808",
+      "desc": "by xksh808, ran by HiAi808 Hub; agent studio, Find/Build/Sell/Manage, Paperboy leads, QR-stack bridge",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/cornersite808.md"
+    },
+    {
+      "pillar": 56,
+      "name": "Creator Studio",
+      "slug": "creator-studio",
+      "desc": "creator studio",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/creator-studio.md"
+    },
+    {
+      "pillar": 57,
+      "name": "CRM Toolkit",
+      "slug": "crm-toolkit",
+      "desc": "CRM toolkit",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/crm-toolkit.md"
+    },
+    {
+      "pillar": 58,
+      "name": "Cubot Harness",
+      "slug": "cubot-harness",
+      "desc": "AI-customer cubots with keyword bubbles streaming into a waiting door",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/cubot-harness.md"
+    },
+    {
+      "pillar": 59,
+      "name": "Cyber Monday deals",
+      "slug": "cyber-monday-deals",
+      "desc": "Cyber Monday deals page",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/cyber-monday-deals.md"
+    },
+    {
+      "pillar": 60,
+      "name": "Da Bald Guy \u2014 Kahuku Door",
+      "slug": "da-bald-guy-kahuku-door",
+      "desc": "Kahuku business door sample",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/da-bald-guy-kahuku-door.md"
+    },
+    {
+      "pillar": 61,
+      "name": "Daily Hub",
+      "slug": "daily-hub",
+      "desc": "daily hub",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/daily-hub.md"
+    },
+    {
+      "pillar": 62,
+      "name": "Daily Learn 808",
+      "slug": "daily-learn-808",
+      "desc": "daily learning, 24 letters",
+      "category": "SKILLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/daily-learn-808.md"
+    },
+    {
+      "pillar": 63,
+      "name": "Demo Skate Skool",
+      "slug": "demo-skate-skool",
+      "desc": "skate school demo",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/demo-skate-skool.md"
+    },
+    {
+      "pillar": 64,
+      "name": "AI Taught Studio and Lab Factory",
+      "slug": "design-studio",
+      "desc": "design studio and lab factory",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/design-studio.md"
+    },
+    {
+      "pillar": 65,
+      "name": "Development",
+      "slug": "development",
+      "desc": "development workspace",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/development.md"
+    },
+    {
+      "pillar": 66,
+      "name": "Development \u2014 MUSE-X-PERT OS",
+      "slug": "development-muse-x-pert-os",
+      "desc": "development in MuseXpert OS",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/development-muse-x-pert-os.md"
+    },
+    {
+      "pillar": 67,
+      "name": "Direct Order Page Demo",
+      "slug": "direct-order-page-demo",
+      "desc": "direct order page demo",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/direct-order-page-demo.md"
+    },
+    {
+      "pillar": 68,
+      "name": "DoorForge",
+      "slug": "doorforge",
+      "desc": "door builder forge",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/doorforge.md"
+    },
+    {
+      "pillar": 69,
+      "name": "Dos Jefes \u2014 Honolulu Door",
+      "slug": "dos-jefes-honolulu-door",
+      "desc": "Honolulu business door sample",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/dos-jefes-honolulu-door.md"
+    },
+    {
+      "pillar": 70,
+      "name": "Eco Toolkit",
+      "slug": "eco-toolkit",
+      "desc": "ecosystem toolkit",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/eco-toolkit.md"
+    },
+    {
+      "pillar": 71,
+      "name": "Ecosystem",
+      "slug": "ecosystem",
+      "desc": "ecosystem overview",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/ecosystem.md"
+    },
+    {
+      "pillar": 72,
+      "name": "Ecosystem Map",
+      "slug": "ecosystem-map",
+      "desc": "ecosystem map",
+      "category": "SKILLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/ecosystem-map.md"
+    },
+    {
+      "pillar": 73,
+      "name": "Feedough Space",
+      "slug": "feedough-space",
+      "desc": "Feedough space",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/feedough-space.md"
+    },
+    {
+      "pillar": 74,
+      "name": "Fig",
+      "slug": "fig",
+      "desc": "Fig knowledgebase/interface agent",
+      "category": "SKILLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/fig.md"
+    },
+    {
+      "pillar": 75,
+      "name": "Finance",
+      "slug": "finance",
+      "desc": "finance workspace",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/finance.md"
+    },
+    {
+      "pillar": 76,
+      "name": "Finance \u2014 MUSE-X-PERT OS",
+      "slug": "finance-muse-x-pert-os",
+      "desc": "finance in MuseXpert OS",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/finance-muse-x-pert-os.md"
+    },
+    {
+      "pillar": 77,
+      "name": "FirstPlay",
+      "slug": "firstplay",
+      "desc": "first play tool",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/firstplay.md"
+    },
+    {
+      "pillar": 78,
+      "name": "Flap-a-Me",
+      "slug": "flap-a-me",
+      "desc": "Flap-a-Me game/tool",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/flap-a-me.md"
+    },
+    {
+      "pillar": 79,
+      "name": "Flash Sprint",
+      "slug": "flash-sprint",
+      "desc": "flash sprint tool",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/flash-sprint.md"
+    },
+    {
+      "pillar": 80,
+      "name": "Flood Pack",
+      "slug": "flood-pack",
+      "desc": "flood pack",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/flood-pack.md"
+    },
+    {
+      "pillar": 81,
+      "name": "Food Truck Template Pack",
+      "slug": "food-truck-template-pack",
+      "desc": "food truck templates",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/food-truck-template-pack.md"
+    },
+    {
+      "pillar": 82,
+      "name": "Founder's Muse Dash",
+      "slug": "founder-s-muse-dash",
+      "desc": "Founder dashboard",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/founder-s-muse-dash.md"
+    },
+    {
+      "pillar": 83,
+      "name": "Founder Sprint Clock",
+      "slug": "founder-sprint-clock",
+      "desc": "sprint clock",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/founder-sprint-clock.md"
+    },
+    {
+      "pillar": 84,
+      "name": "FreeLLMAPI",
+      "slug": "freellmapi",
+      "desc": "free LLM API tool",
+      "category": "SKILLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/freellmapi.md"
+    },
+    {
+      "pillar": 85,
+      "name": "Frozen Core 808 Whole Business",
+      "slug": "frozen-core-808-whole-business",
+      "desc": "whole business; AI Shell, Frozen Spine Node, Superlab WebUI wrapper, MCP Window, Buttons, Agent Market",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/frozen-core-808-whole-business.md"
+    },
+    {
+      "pillar": 86,
+      "name": "Frozen Core Playbook",
+      "slug": "frozen-core-playbook",
+      "desc": "frozen core playbook",
+      "category": "SKILLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/frozen-core-playbook.md"
+    },
+    {
+      "pillar": 87,
+      "name": "Full Machine",
+      "slug": "full-machine",
+      "desc": "full machine overview",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/full-machine.md"
+    },
+    {
+      "pillar": 88,
+      "name": "Full Machine OS",
+      "slug": "full-machine-os",
+      "desc": "full machine OS",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/full-machine-os.md"
+    },
+    {
+      "pillar": 89,
+      "name": "Full Production",
+      "slug": "full-production",
+      "desc": "full production workspace",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/full-production.md"
+    },
+    {
+      "pillar": 90,
+      "name": "Gaming Platform",
+      "slug": "gaming-platform",
+      "desc": "gaming platform",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/gaming-platform.md"
+    },
+    {
+      "pillar": 91,
+      "name": "Genspark \u2014 AI Lab",
+      "slug": "genspark-ai-lab",
+      "desc": "Genspark AI lab",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/genspark-ai-lab.md"
+    },
+    {
+      "pillar": 92,
+      "name": "Get The Read",
+      "slug": "get-the-read",
+      "desc": "get the read tool",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/get-the-read.md"
+    },
+    {
+      "pillar": 93,
+      "name": "Get Visible Learning Course",
+      "slug": "get-visible-learning-course",
+      "desc": "visibility learning course",
+      "category": "SKILLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/get-visible-learning-course.md"
+    },
+    {
+      "pillar": 94,
+      "name": "Git Repo Prompt Machine 808",
+      "slug": "git-repo-prompt-machine-808",
+      "desc": "prompt to own-name watermarked 01-04 pack and repo; code editor and tap builder, Prompt Mod engine",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/git-repo-prompt-machine-808.md"
+    },
+    {
+      "pillar": 95,
+      "name": "GitReverse QR Agent Maker",
+      "slug": "gitreverse-qr-agent-maker",
+      "desc": "QR Stack Dynamo; repo to GitReverse prompt, QR agents, stack/compile multi-agent dynamos, module MCP cards",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/gitreverse-qr-agent-maker.md"
+    },
+    {
+      "pillar": 96,
+      "name": "Godmode Superhuman Clones",
+      "slug": "godmode-superhuman-clones",
+      "desc": "superhuman clones pack",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/godmode-superhuman-clones.md"
+    },
+    {
+      "pillar": 97,
+      "name": "Google Maps",
+      "slug": "google-maps",
+      "desc": "Google Maps tool",
+      "category": "SKILLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/google-maps.md"
+    },
+    {
+      "pillar": 98,
+      "name": "Hoolulu Intelligence AI Hub [HiAi808]",
+      "slug": "gpt-intelligence-ai-hub",
+      "desc": "Amanda, modules, BYO, Pinchy, components hub",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/gpt-intelligence-ai-hub.md"
+    },
+    {
+      "pillar": 99,
+      "name": "GPT808",
+      "slug": "gpt808",
+      "desc": "GPT808 skills touch module",
+      "category": "SKILLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/gpt808.md"
+    },
+    {
+      "pillar": 100,
+      "name": "Grok Bot",
+      "slug": "grok-bot",
+      "desc": "Grok bot",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/grok-bot.md"
+    },
+    {
+      "pillar": 101,
+      "name": "Grok Bot \u2014 AI Teammates",
+      "slug": "grok-bot-ai-teammates",
+      "desc": "Grok AI teammates",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/grok-bot-ai-teammates.md"
+    },
+    {
+      "pillar": 102,
+      "name": "Hawaii AI Agency",
+      "slug": "hawaii-ai-agency",
+      "desc": "Hawaii AI agency",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/hawaii-ai-agency.md"
+    },
+    {
+      "pillar": 103,
+      "name": "Hawaii Pidgin",
+      "slug": "hawaii-pidgin",
+      "desc": "Hawaii Pidgin tool",
+      "category": "SKILLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/hawaii-pidgin.md"
+    },
+    {
+      "pillar": 104,
+      "name": "Hawaii SMB Research Reports",
+      "slug": "hawaii-smb-research-reports",
+      "desc": "Hawaii small business research",
+      "category": "SKILLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/hawaii-smb-research-reports.md"
+    },
+    {
+      "pillar": 105,
+      "name": "Hermuse HiAi808 Hub",
+      "slug": "hermuse-hiai808-hub",
+      "desc": "Hermes + Smash one-unit hub; chat-only surface, Hermesio, Jarvis voice, Vision808, frozen spine, power drawer",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/hermuse-hiai808-hub.md"
+    },
+    {
+      "pillar": 106,
+      "name": "HiAi808 Business Kit",
+      "slug": "hiai808-business-kit",
+      "desc": "HiAi808 business kit",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/hiai808-business-kit.md"
+    },
+    {
+      "pillar": 107,
+      "name": "Hoolulu Library",
+      "slug": "hoolulu-library",
+      "desc": "Hoolulu library",
+      "category": "SKILLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/hoolulu-library.md"
+    },
+    {
+      "pillar": 108,
+      "name": "Hoolulu OS Test Deck",
+      "slug": "hoolulu-os-test-deck",
+      "desc": "Hoolulu OS test deck",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/hoolulu-os-test-deck.md"
+    },
+    {
+      "pillar": 109,
+      "name": "Hoolulu SDK",
+      "slug": "hoolulu-sdk",
+      "desc": "Hoolulu SDK",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/hoolulu-sdk.md"
+    },
+    {
+      "pillar": 110,
+      "name": "Hoolulu Systems Hub Interface",
+      "slug": "hoolulu-systems-hub-interface",
+      "desc": "systems hub interface",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/hoolulu-systems-hub-interface.md"
+    },
+    {
+      "pillar": 111,
+      "name": "HQ Command",
+      "slug": "hq-command",
+      "desc": "HQ command",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/hq-command.md"
+    },
+    {
+      "pillar": 112,
+      "name": "HQ Command \u2014 MUSE-X-PERT OS",
+      "slug": "hq-command-muse-x-pert-os",
+      "desc": "HQ command in MuseXpert OS",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/hq-command-muse-x-pert-os.md"
+    },
+    {
+      "pillar": 113,
+      "name": "Human Asynchronous API Endpoint",
+      "slug": "human-asynchronous-api-endpoint",
+      "desc": "human API endpoint",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/human-asynchronous-api-endpoint.md"
+    },
+    {
+      "pillar": 114,
+      "name": "IMGCODE",
+      "slug": "imgcode",
+      "desc": "image to code tool",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/imgcode.md"
+    },
+    {
+      "pillar": 115,
+      "name": "IMGCODE v0.3 Test Drive",
+      "slug": "imgcode-v0-3-test-drive",
+      "desc": "IMGCODE test drive",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/imgcode-v0-3-test-drive.md"
+    },
+    {
+      "pillar": 116,
+      "name": "IMGCODE v0.4",
+      "slug": "imgcode-v0-4",
+      "desc": "IMGCODE version 0.4",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/imgcode-v0-4.md"
+    },
+    {
+      "pillar": 117,
+      "name": "Jeffrey's Podcast and Comedy Skits",
+      "slug": "jeffrey-s-podcast-and-comedy-skits",
+      "desc": "Jeffrey podcast and comedy site",
+      "category": "SKILLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/jeffrey-s-podcast-and-comedy-skits.md"
+    },
+    {
+      "pillar": 118,
+      "name": "K Rose Barber and Hairstyling",
+      "slug": "k-rose-barber-and-hairstyling",
+      "desc": "barber and hairstyling door",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/k-rose-barber-and-hairstyling.md"
+    },
+    {
+      "pillar": 119,
+      "name": "Kauikalani Import Export",
+      "slug": "kauikalani-import-export",
+      "desc": "import export door",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/kauikalani-import-export.md"
+    },
+    {
+      "pillar": 120,
+      "name": "Knowledgebase",
+      "slug": "knowledgebase",
+      "desc": "knowledgebase",
+      "category": "SKILLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/knowledgebase.md"
+    },
+    {
+      "pillar": 121,
+      "name": "Knowledgebase \u2014 MUSE-X-PERT OS",
+      "slug": "knowledgebase-muse-x-pert-os",
+      "desc": "knowledgebase in MuseXpert OS",
+      "category": "SKILLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/knowledgebase-muse-x-pert-os.md"
+    },
+    {
+      "pillar": 122,
+      "name": "Koa iLander 808",
+      "slug": "koa-ilander-808",
+      "desc": "Koa iLander tool",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/koa-ilander-808.md"
+    },
+    {
+      "pillar": 123,
+      "name": "K\u014dkua Desk",
+      "slug": "kokua-cost",
+      "desc": "K\u014dkua cost desk",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/kokua-cost.md"
+    },
+    {
+      "pillar": 124,
+      "name": "Kutthroat Barbershop",
+      "slug": "kutthroat-barbershop",
+      "desc": "barbershop door",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/kutthroat-barbershop.md"
+    },
+    {
+      "pillar": 125,
+      "name": "Lacoy's Food Truck \u2014 Wahiawa Door",
+      "slug": "lacoy-s-food-truck-wahiawa-door",
+      "desc": "Wahiawa food truck door",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/lacoy-s-food-truck-wahiawa-door.md"
+    },
+    {
+      "pillar": 126,
+      "name": "Lantern Desk",
+      "slug": "lantern-desk",
+      "desc": "lantern desk",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/lantern-desk.md"
+    },
+    {
+      "pillar": 127,
+      "name": "LeadLens",
+      "slug": "leadlens",
+      "desc": "lead lens tool",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/leadlens.md"
+    },
+    {
+      "pillar": 128,
+      "name": "Learner Manual",
+      "slug": "learner-manual",
+      "desc": "learner manual",
+      "category": "SKILLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/learner-manual.md"
+    },
+    {
+      "pillar": 129,
+      "name": "HiAi Super Agent",
+      "slug": "letter-0471983c6d04",
+      "desc": "HiAi super agent letter",
+      "category": "SKILLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/letter-0471983c6d04.md"
+    },
+    {
+      "pillar": 130,
+      "name": "Day Three Scorecard",
+      "slug": "letter-3ef9f5b756d6",
+      "desc": "day three scorecard",
+      "category": "SKILLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/letter-3ef9f5b756d6.md"
+    },
+    {
+      "pillar": 131,
+      "name": "The Firm Layer",
+      "slug": "letter-96c33b5fd366",
+      "desc": "firm layer letter",
+      "category": "SKILLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/letter-96c33b5fd366.md"
+    },
+    {
+      "pillar": 132,
+      "name": "Day Two Scorecard",
+      "slug": "letter-c26f13583211",
+      "desc": "day two scorecard",
+      "category": "SKILLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/letter-c26f13583211.md"
+    },
+    {
+      "pillar": 133,
+      "name": "Link Everything",
+      "slug": "link-everything",
+      "desc": "link everything hub",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/link-everything.md"
+    },
+    {
+      "pillar": 134,
+      "name": "Local Joe QR Mockup",
+      "slug": "local-joe-qr-mockup",
+      "desc": "local QR mockup",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/local-joe-qr-mockup.md"
+    },
+    {
+      "pillar": 135,
+      "name": "Loopwise",
+      "slug": "loopwise",
+      "desc": "Loopwise free twin tool",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/loopwise.md"
+    },
+    {
+      "pillar": 136,
+      "name": "Low Cost Drain Plumbing Gift",
+      "slug": "low-cost-drain-plumbing-gift",
+      "desc": "plumbing gift door",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/low-cost-drain-plumbing-gift.md"
+    },
+    {
+      "pillar": 137,
+      "name": "Maintenance",
+      "slug": "maintenance",
+      "desc": "maintenance workspace",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/maintenance.md"
+    },
+    {
+      "pillar": 138,
+      "name": "Make Mobile",
+      "slug": "make-mobile",
+      "desc": "make mobile tool",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/make-mobile.md"
+    },
+    {
+      "pillar": 139,
+      "name": "Market Number and Marketplace Wedge",
+      "slug": "market-number-and-marketplace-wedge",
+      "desc": "market number and wedge",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/market-number-and-marketplace-wedge.md"
+    },
+    {
+      "pillar": 140,
+      "name": "Marketing",
+      "slug": "marketing",
+      "desc": "marketing workspace",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/marketing.md"
+    },
+    {
+      "pillar": 141,
+      "name": "Marketing \u2014 MUSE-X-PERT OS",
+      "slug": "marketing-muse-x-pert-os",
+      "desc": "marketing in MuseXpert OS",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/marketing-muse-x-pert-os.md"
+    },
+    {
+      "pillar": 142,
+      "name": "MCP App Generator",
+      "slug": "mcp-app-generator",
+      "desc": "MCP app generator",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/mcp-app-generator.md"
+    },
+    {
+      "pillar": 143,
+      "name": "MD Web App",
+      "slug": "md-web-app",
+      "desc": "markdown web app",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/md-web-app.md"
+    },
+    {
+      "pillar": 144,
+      "name": "MicroEarn808",
+      "slug": "microearn808",
+      "desc": "micro earn tool",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/microearn808.md"
+    },
+    {
+      "pillar": 145,
+      "name": "Mini Apps 808",
+      "slug": "mini-apps-808",
+      "desc": "mini apps shelf",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/mini-apps-808.md"
+    },
+    {
+      "pillar": 146,
+      "name": "Mini Playable Payout 808",
+      "slug": "mini-playable-payout-808",
+      "desc": "mini playable payout demo",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/mini-playable-payout-808.md"
+    },
+    {
+      "pillar": 147,
+      "name": "Money Pins",
+      "slug": "money-pins",
+      "desc": "money pins board",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/money-pins.md"
+    },
+    {
+      "pillar": 148,
+      "name": "Money Skills Map",
+      "slug": "money-skills-map",
+      "desc": "money skills map",
+      "category": "SKILLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/money-skills-map.md"
+    },
+    {
+      "pillar": 149,
+      "name": "Money Wells Map",
+      "slug": "money-wells-map",
+      "desc": "money wells map",
+      "category": "SKILLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/money-wells-map.md"
+    },
+    {
+      "pillar": 150,
+      "name": "Munch 'N Brunch \u2014 Waikiki Door",
+      "slug": "munch-n-brunch-waikiki-door",
+      "desc": "Waikiki food door sample",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/munch-n-brunch-waikiki-door.md"
+    },
+    {
+      "pillar": 151,
+      "name": "Muse",
+      "slug": "muse",
+      "desc": "Muse space",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/muse.md"
+    },
+    {
+      "pillar": 152,
+      "name": "Muse Interface",
+      "slug": "muse-interface",
+      "desc": "Muse interface",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/muse-interface.md"
+    },
+    {
+      "pillar": 153,
+      "name": "MUSE-X-PERT OS",
+      "slug": "muse-x-pert-os",
+      "desc": "MuseXpert OS",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/muse-x-pert-os.md"
+    },
+    {
+      "pillar": 154,
+      "name": "Muse Xpert Shell",
+      "slug": "muse-xpert-shell",
+      "desc": "MuseXpert shell",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/muse-xpert-shell.md"
+    },
+    {
+      "pillar": 155,
+      "name": "MuseXpert",
+      "slug": "musexpert",
+      "desc": "MuseXpert router",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/musexpert.md"
+    },
+    {
+      "pillar": 156,
+      "name": "MuseXpert 808 Assistant",
+      "slug": "musexpert-808-assistant",
+      "desc": "MuseXpert assistant",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/musexpert-808-assistant.md"
+    },
+    {
+      "pillar": 157,
+      "name": "MuseXpert \u2014 MUSE-X-PERT OS",
+      "slug": "musexpert-muse-x-pert-os",
+      "desc": "MuseXpert in MuseXpert OS",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/musexpert-muse-x-pert-os.md"
+    },
+    {
+      "pillar": 158,
+      "name": "Nod Builder",
+      "slug": "nod-builder",
+      "desc": "nod builder",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/nod-builder.md"
+    },
+    {
+      "pillar": 159,
+      "name": "Oddly Satisfying Color Game",
+      "slug": "oddly-satisfying-color-game",
+      "desc": "POP POP color game",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/oddly-satisfying-color-game.md"
+    },
+    {
+      "pillar": 160,
+      "name": "Offer Ladder Funnel",
+      "slug": "offer-ladder-funnel",
+      "desc": "offer ladder funnel",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/offer-ladder-funnel.md"
+    },
+    {
+      "pillar": 161,
+      "name": "One Building Game",
+      "slug": "one-building-game",
+      "desc": "one building game",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/one-building-game.md"
+    },
+    {
+      "pillar": 162,
+      "name": "ONE YES \u2014 The Series",
+      "slug": "one-yes-the-series",
+      "desc": "ONE YES short drama series",
+      "category": "SKILLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/one-yes-the-series.md"
+    },
+    {
+      "pillar": 163,
+      "name": "OneDoor Finder",
+      "slug": "onedoor-finder",
+      "desc": "one door finder",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/onedoor-finder.md"
+    },
+    {
+      "pillar": 164,
+      "name": "OnePrompt",
+      "slug": "oneprompt",
+      "desc": "one prompt builds",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/oneprompt.md"
+    },
+    {
+      "pillar": 165,
+      "name": "Operations",
+      "slug": "operations",
+      "desc": "operations workspace",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/operations.md"
+    },
+    {
+      "pillar": 166,
+      "name": "Operations \u2014 MUSE-X-PERT OS",
+      "slug": "operations-muse-x-pert-os",
+      "desc": "operations in MuseXpert OS",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/operations-muse-x-pert-os.md"
+    },
+    {
+      "pillar": 167,
+      "name": "OwnShelf",
+      "slug": "ownshelf",
+      "desc": "own shelf",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/ownshelf.md"
+    },
+    {
+      "pillar": 168,
+      "name": "Patchcrew",
+      "slug": "patchcrew",
+      "desc": "patch crew tool",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/patchcrew.md"
+    },
+    {
+      "pillar": 169,
+      "name": "PawChamp",
+      "slug": "pawchamp",
+      "desc": "PawChamp tool",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/pawchamp.md"
+    },
+    {
+      "pillar": 170,
+      "name": "Personal AI Twin",
+      "slug": "personal-ai-twin",
+      "desc": "personal AI twin",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/personal-ai-twin.md"
+    },
+    {
+      "pillar": 171,
+      "name": "Phantom Forces Doctrine",
+      "slug": "phantom-forces-doctrine",
+      "desc": "Phantom Forces doctrine, 7 forces",
+      "category": "SKILLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/phantom-forces-doctrine.md"
+    },
+    {
+      "pillar": 172,
+      "name": "Phone Agent",
+      "slug": "phone-agent",
+      "desc": "phone agent",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/phone-agent.md"
+    },
+    {
+      "pillar": 173,
+      "name": "Pindrop a0 HeyGen Muse Chain",
+      "slug": "pindrop-a0-heygen-muse-chain",
+      "desc": "Pindrop HeyGen chain",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/pindrop-a0-heygen-muse-chain.md"
+    },
+    {
+      "pillar": 174,
+      "name": "Plate Lunch Order App",
+      "slug": "plate-lunch-order-app",
+      "desc": "plate lunch order app",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/plate-lunch-order-app.md"
+    },
+    {
+      "pillar": 175,
+      "name": "Plate Lunch Template Pack",
+      "slug": "plate-lunch-template-pack",
+      "desc": "plate lunch templates",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/plate-lunch-template-pack.md"
+    },
+    {
+      "pillar": 176,
+      "name": "PocketChief",
+      "slug": "pocketchief",
+      "desc": "pocket chief tool",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/pocketchief.md"
+    },
+    {
+      "pillar": 177,
+      "name": "Noct808",
+      "slug": "polsia-landing",
+      "desc": "AI night crew company; Sunrise Report, nothing spends/sends/publishes without Founder tap",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/polsia-landing.md"
+    },
+    {
+      "pillar": 178,
+      "name": "Popstall",
+      "slug": "popstall",
+      "desc": "pop stall tool",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/popstall.md"
+    },
+    {
+      "pillar": 179,
+      "name": "Postloop",
+      "slug": "postloop",
+      "desc": "post loop tool",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/postloop.md"
+    },
+    {
+      "pillar": 180,
+      "name": "PromptAtlas",
+      "slug": "promptatlas",
+      "desc": "prompt map/library",
+      "category": "SKILLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/promptatlas.md"
+    },
+    {
+      "pillar": 181,
+      "name": "PromptLens",
+      "slug": "promptlens",
+      "desc": "see prompt clear",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/promptlens.md"
+    },
+    {
+      "pillar": 182,
+      "name": "Puter Clone 808",
+      "slug": "puter-clone-808",
+      "desc": "Amanda chatbot door, BYOX builder",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/puter-clone-808.md"
+    },
+    {
+      "pillar": 183,
+      "name": "Quiz + Portal Spec Diagram",
+      "slug": "quiz-portal-spec-diagram",
+      "desc": "quiz and portal diagram",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/quiz-portal-spec-diagram.md"
+    },
+    {
+      "pillar": 184,
+      "name": "R2N 808 Builder Showcase",
+      "slug": "r2n-808-builder-showcase",
+      "desc": "R2N builder showcase",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/r2n-808-builder-showcase.md"
+    },
+    {
+      "pillar": 185,
+      "name": "ragz2niches",
+      "slug": "ragz2niches",
+      "desc": "ragz to niches tool",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/ragz2niches.md"
+    },
+    {
+      "pillar": 186,
+      "name": "R2N 808 Builder",
+      "slug": "rea-cloning-tool",
+      "desc": "builds most, Skills/Plugins/Agents/Apps",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/rea-cloning-tool.md"
+    },
+    {
+      "pillar": 187,
+      "name": "REA Wizardry Factory",
+      "slug": "rea-wizardry-factory",
+      "desc": "DFY custom systems",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/rea-wizardry-factory.md"
+    },
+    {
+      "pillar": 188,
+      "name": "REA Workspace",
+      "slug": "rea-workspace",
+      "desc": "172 generators, 98 templates",
+      "category": "SKILLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/rea-workspace.md"
+    },
+    {
+      "pillar": 189,
+      "name": "ReelMint",
+      "slug": "reelmint",
+      "desc": "reel mint video tool",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/reelmint.md"
+    },
+    {
+      "pillar": 190,
+      "name": "Refinery Fitness Gift",
+      "slug": "refinery-fitness-gift",
+      "desc": "fitness gift door",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/refinery-fitness-gift.md"
+    },
+    {
+      "pillar": 191,
+      "name": "Replit",
+      "slug": "replit",
+      "desc": "Replit workspace",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/replit.md"
+    },
+    {
+      "pillar": 192,
+      "name": "Repos MCP Chat",
+      "slug": "repos-mcp-chat",
+      "desc": "repos as GitMCP endpoints with chat lookup and copyable MCP config",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/repos-mcp-chat.md"
+    },
+    {
+      "pillar": 193,
+      "name": "Review QR Studio",
+      "slug": "review-qr-studio",
+      "desc": "review QR studio",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/review-qr-studio.md"
+    },
+    {
+      "pillar": 194,
+      "name": "Ricky Achoi Surf",
+      "slug": "ricky-achoi-surf",
+      "desc": "Ricky surf door",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/ricky-achoi-surf.md"
+    },
+    {
+      "pillar": 195,
+      "name": "Ricky's Hawaiian Products",
+      "slug": "ricky-s-hawaiian-products",
+      "desc": "Hawaiian products door",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/ricky-s-hawaiian-products.md"
+    },
+    {
+      "pillar": 196,
+      "name": "SaaS Builder",
+      "slug": "saas-builder",
+      "desc": "SaaS builder",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/saas-builder.md"
+    },
+    {
+      "pillar": 197,
+      "name": "Sales",
+      "slug": "sales",
+      "desc": "sales workspace",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/sales.md"
+    },
+    {
+      "pillar": 198,
+      "name": "Sales \u2014 MUSE-X-PERT OS",
+      "slug": "sales-muse-x-pert-os",
+      "desc": "sales in MuseXpert OS",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/sales-muse-x-pert-os.md"
+    },
+    {
+      "pillar": 199,
+      "name": "Self-Run AI Firm",
+      "slug": "self-run-ai-firm",
+      "desc": "self-run AI firm",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/self-run-ai-firm.md"
+    },
+    {
+      "pillar": 200,
+      "name": "Service Doors",
+      "slug": "service-doors",
+      "desc": "six doors to Aiden, Superagent, Superagent Nova, Nova Macro, Mecca, Supernova; gold knobs, no sign-in",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/service-doors.md"
+    },
+    {
+      "pillar": 201,
+      "name": "Settlement Scam Guard",
+      "slug": "settlement-scam-guard",
+      "desc": "settlement scam guard",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/settlement-scam-guard.md"
+    },
+    {
+      "pillar": 202,
+      "name": "Shane Surf Upgrade",
+      "slug": "shane-surf-upgrade",
+      "desc": "Shane surf upgrade with POS",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/shane-surf-upgrade.md"
+    },
+    {
+      "pillar": 203,
+      "name": "Short Drama Maker",
+      "slug": "short-drama-maker",
+      "desc": "short drama maker",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/short-drama-maker.md"
+    },
+    {
+      "pillar": 204,
+      "name": "SMB Startup Finder",
+      "slug": "smb-startup-finder",
+      "desc": "small business startup finder",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/smb-startup-finder.md"
+    },
+    {
+      "pillar": 205,
+      "name": "Social Security Account Setup Guide",
+      "slug": "social-security-account-setup-guide",
+      "desc": "Social Security setup guide",
+      "category": "SKILLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/social-security-account-setup-guide.md"
+    },
+    {
+      "pillar": 206,
+      "name": "Software Studio",
+      "slug": "software-studio",
+      "desc": "software studio",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/software-studio.md"
+    },
+    {
+      "pillar": 207,
+      "name": "Spck 808 REA Editor",
+      "slug": "spck-808-rea-editor",
+      "desc": "code + REA 9 fields",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/spck-808-rea-editor.md"
+    },
+    {
+      "pillar": 208,
+      "name": "StitchForge Frontend",
+      "slug": "stitchforge-frontend",
+      "desc": "StitchForge frontend builder",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/stitchforge-frontend.md"
+    },
+    {
+      "pillar": 209,
+      "name": "Super Agency in a Box",
+      "slug": "super-agency-in-a-box",
+      "desc": "super agency in a box",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/super-agency-in-a-box.md"
+    },
+    {
+      "pillar": 210,
+      "name": "Super Termux 808",
+      "slug": "super-termux-808",
+      "desc": "super Termux tool",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/super-termux-808.md"
+    },
+    {
+      "pillar": 211,
+      "name": "Superfiliate MCP",
+      "slug": "superfiliate-mcp",
+      "desc": "superfiliate MCP",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/superfiliate-mcp.md"
+    },
+    {
+      "pillar": 212,
+      "name": "Superior Bot Onboarding Funnel",
+      "slug": "superior-bot-onboarding-funnel",
+      "desc": "bot onboarding funnel",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/superior-bot-onboarding-funnel.md"
+    },
+    {
+      "pillar": 213,
+      "name": "Supermarket",
+      "slug": "supermarket",
+      "desc": "supermarket tool",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/supermarket.md"
+    },
+    {
+      "pillar": 214,
+      "name": "System Dash",
+      "slug": "system-dash",
+      "desc": "system dashboard",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/system-dash.md"
+    },
+    {
+      "pillar": 215,
+      "name": "TapReach",
+      "slug": "tapreach",
+      "desc": "tap reach tool",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/tapreach.md"
+    },
+    {
+      "pillar": 216,
+      "name": "Tasklane",
+      "slug": "tasklane",
+      "desc": "Tasklane free twin tool",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/tasklane.md"
+    },
+    {
+      "pillar": 217,
+      "name": "Teamily \u2014 Operations",
+      "slug": "teamily-operations",
+      "desc": "Teamily operations",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/teamily-operations.md"
+    },
+    {
+      "pillar": 218,
+      "name": "Teamily \u2014 Post to Socials",
+      "slug": "teamily-post-to-socials",
+      "desc": "Teamily social posting",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/teamily-post-to-socials.md"
+    },
+    {
+      "pillar": 219,
+      "name": "Teamily System Codespace",
+      "slug": "teamily-system-codespace",
+      "desc": "Teamily codespace",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/teamily-system-codespace.md"
+    },
+    {
+      "pillar": 220,
+      "name": "Termux Environment",
+      "slug": "termux-environment",
+      "desc": "Termux environment",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/termux-environment.md"
+    },
+    {
+      "pillar": 221,
+      "name": "Termux Environment \u2014 MUSE-X-PERT OS",
+      "slug": "termux-environment-muse-x-pert-os",
+      "desc": "Termux in MuseXpert OS",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/termux-environment-muse-x-pert-os.md"
+    },
+    {
+      "pillar": 222,
+      "name": "The Vision \u2014 Designed",
+      "slug": "the-vision-designed",
+      "desc": "vision designed page",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/the-vision-designed.md"
+    },
+    {
+      "pillar": 223,
+      "name": "Threadnote",
+      "slug": "threadnote",
+      "desc": "thread note tool",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/threadnote.md"
+    },
+    {
+      "pillar": 224,
+      "name": "Thyda's Tacos \u2014 Kakaako Door",
+      "slug": "thyda-s-tacos-kakaako-door",
+      "desc": "Kakaako tacos door sample",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/thyda-s-tacos-kakaako-door.md"
+    },
+    {
+      "pillar": 225,
+      "name": "Toolbloom",
+      "slug": "toolbloom",
+      "desc": "tool bloom shelf",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/toolbloom.md"
+    },
+    {
+      "pillar": 226,
+      "name": "ToolHarbor",
+      "slug": "toolharbor",
+      "desc": "tool harbor shelf",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/toolharbor.md"
+    },
+    {
+      "pillar": 227,
+      "name": "ToolHarbor MCP",
+      "slug": "toolharbor-mcp",
+      "desc": "ToolHarbor MCP",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/toolharbor-mcp.md"
+    },
+    {
+      "pillar": 228,
+      "name": "Tools Ecosystem",
+      "slug": "tools-ecosystem",
+      "desc": "tools ecosystem",
+      "category": "PLUGINS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/tools-ecosystem.md"
+    },
+    {
+      "pillar": 229,
+      "name": "Uncle Ron's Kitchen",
+      "slug": "uncle-ron-s-kitchen",
+      "desc": "food stand sample",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/uncle-ron-s-kitchen.md"
+    },
+    {
+      "pillar": 230,
+      "name": "Vicariously Vetted Loop Mods",
+      "slug": "vicariously-vetted-loop-mods",
+      "desc": "vetted loop mods",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/vicariously-vetted-loop-mods.md"
+    },
+    {
+      "pillar": 231,
+      "name": "View Booster",
+      "slug": "view-booster",
+      "desc": "view booster tool",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/view-booster.md"
+    },
+    {
+      "pillar": 232,
+      "name": "Vik808",
+      "slug": "viktor",
+      "desc": "Vik808 runner agent",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/viktor.md"
+    },
+    {
+      "pillar": 233,
+      "name": "Viral Money Tools",
+      "slug": "viral-money-tools",
+      "desc": "viral money tools shelf",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/viral-money-tools.md"
+    },
+    {
+      "pillar": 234,
+      "name": "Walmart Spread Finder",
+      "slug": "walmart-spread-finder",
+      "desc": "Walmart spread finder",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/walmart-spread-finder.md"
+    },
+    {
+      "pillar": 235,
+      "name": "WebForge",
+      "slug": "webforge",
+      "desc": "web forge builder",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/webforge.md"
+    },
+    {
+      "pillar": 236,
+      "name": "Wong Roger DDS Gift",
+      "slug": "wong-roger-dds-gift",
+      "desc": "dentist gift door",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/wong-roger-dds-gift.md"
+    },
+    {
+      "pillar": 237,
+      "name": "XKSH Experience Dev Mode",
+      "slug": "xksh-experience-dev-mode",
+      "desc": "XKSH dev mode",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/xksh-experience-dev-mode.md"
+    },
+    {
+      "pillar": 238,
+      "name": "XKSH808 Assistant",
+      "slug": "xksh808-assistant",
+      "desc": "XKSH808 assistant",
+      "category": "PLUGINS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/xksh808-assistant.md"
+    },
+    {
+      "pillar": 239,
+      "name": "XKSH808 Chalkboard Dashboard",
+      "slug": "xksh808-chalkboard-dashboard",
+      "desc": "chalkboard dashboard",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/xksh808-chalkboard-dashboard.md"
+    },
+    {
+      "pillar": 240,
+      "name": "XKSH808 Digital Services Landing Page",
+      "slug": "xksh808-digital-services-landing-page",
+      "desc": "digital services landing page",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/xksh808-digital-services-landing-page.md"
+    },
+    {
+      "pillar": 241,
+      "name": "XKSH808 Revenue Intelligence",
+      "slug": "xksh808-revenue-intelligence",
+      "desc": "revenue intelligence",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/xksh808-revenue-intelligence.md"
+    },
+    {
+      "pillar": 242,
+      "name": "xksh808 Tree Map",
+      "slug": "xksh808-tree-map",
+      "desc": "tree map",
+      "category": "SKILLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/xksh808-tree-map.md"
+    },
+    {
+      "pillar": 243,
+      "name": "xksh808dsh AI Image & Video Generator",
+      "slug": "xksh808dsh-ai-image-video-generator",
+      "desc": "AI image and video generator",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/xksh808dsh-ai-image-video-generator.md"
+    },
+    {
+      "pillar": 244,
+      "name": "xksh808dsh Store",
+      "slug": "xksh808dsh-store",
+      "desc": "xksh808dsh store",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/xksh808dsh-store.md"
+    },
+    {
+      "pillar": 245,
+      "name": "Yoga Template Pack",
+      "slug": "yoga-template-pack",
+      "desc": "yoga templates",
+      "category": "TOOLS",
+      "placement": "sidebar",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/yoga-template-pack.md"
+    },
+    {
+      "pillar": 246,
+      "name": "YouTube + Meta Content Desk",
+      "slug": "youtube-meta-content-desk",
+      "desc": "YouTube and Meta content desk",
+      "category": "TOOLS",
+      "placement": "library",
+      "slot": "universal-808",
+      "interchangeable": true,
+      "interface": {
+        "input": "text need",
+        "output": "pack / QR / button / brief",
+        "tools": [
+          "gitmcp",
+          "prompt-machine",
+          "r2n"
+        ],
+        "gate": "RSIS808 send+publish, Founder money"
+      },
+      "gitmcp": "https://gitmcp.io/x1500556-ops/hiai808hub",
+      "path": "pillars-246/pillars/youtube-meta-content-desk.md"
+    }
+  ]
+}
